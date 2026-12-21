@@ -170,7 +170,7 @@ langTitle lang =
     extractTitle _                  = []
 
 writeHtml :: PandocMonad m => Pandoc -> m Html
-writeHtml = writeHtml5 def {writerHighlightStyle = Just highlightingStyle}
+writeHtml = writeHtml5 def {writerHighlightMethod = Skylighting highlightingStyle}
 
 highlightingStyle :: Style
 highlightingStyle = pygments
